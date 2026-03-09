@@ -16,4 +16,4 @@ A basic user management system that allows users to create an account, log in, a
 
 ## Installation  
 ```bash
-  https://github.com/yourusername/user-management-system.git  
+  https://github.com/Muhammad-Rizwan-06/Student-User-Portal-with-Authentication.git  
